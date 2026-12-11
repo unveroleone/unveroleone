@@ -20,6 +20,7 @@
 | Project | What it does |
 |---------|--------------|
 | [**DriveFlow**](https://driveflow.ch) | One app for Swiss driving schools: booking, training logs and billing |
+| [**Hermes Voice**](https://github.com/unveroleone/hermes-voice) | Talk to a Hermes Agent out loud through Home Assistant, with your own wake words and personas |
 | [**BlindSpot**](https://github.com/Nainounen/blind-spot) | AI answers for any text you select on macOS, in an overlay screen recorders can't capture |
 | [**Save Sync**](https://github.com/unveroleone/save-sync) | Self-hosted cloud saves for PS Vita, PPSSPP and RetroArch |
 | [**Strimr**](https://github.com/wunax/strimr) | Native Plex and Jellyfin client for Apple devices (contributor) |
@@ -30,6 +31,7 @@
 
 ## Lately
 
+- Built Alfred, a butler on a Home Assistant Voice PE with his own trained wake word, and took over [hermes-voice](https://github.com/unveroleone/hermes-voice) to run him
 - 1st place in a DevOps competition
 - Added pinch-to-zoom, auto-rotate and a Seerr rework to [Strimr](https://github.com/wunax/strimr)
 - 10 shared accounts on my Plex server
